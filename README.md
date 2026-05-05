@@ -1,7 +1,3 @@
-# 🤖 AI Healthcare Trends Multi-Agent System
-
-## Overview
-
 This project implements a **multi-agent LLM-based pipeline** to generate structured insights on **AI in healthcare**.
 
 It uses a modular agent architecture where each agent performs a specific task:
